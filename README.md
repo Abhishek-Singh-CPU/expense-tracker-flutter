@@ -1,16 +1,23 @@
-# expense_tracker
+# Expense Tracker (Flutter)
 
-A new Flutter project.
+A simple Flutter expense tracker built to learn state management and mobile app fundamentals.
 
-## Getting Started
+## Features
+- Add and manage expenses
+- Dynamic UI updates using Provider
+- Clean project structure
+- Cross-platform support
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Dart
+- Provider
+- Git & GitHub
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
+(Add images here)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Learning Outcomes
+- State management using Provider
+- Flutter UI and widget tree
+- Debugging and project structuring
